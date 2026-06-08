@@ -20,3 +20,5 @@ publishing process.
 What I learned:
 I learned how to use triggers, API calls, AI agents, JSON expressions, approval steps, platform routing, and
 workflow logging.
+
+[Click here to view the Project Submission Checklist](https://drive.google.com/drive/folders/1NfFz6iJVrv6ebIRrdA1Pa7mFg7Eb8G4V?usp=drive_link)  
